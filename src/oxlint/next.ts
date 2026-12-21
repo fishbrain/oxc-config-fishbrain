@@ -1,10 +1,10 @@
 import type { OxlintConfig } from 'oxlint';
 
-import { react } from './react.ts';
+import { react, REACT_PLUGINS } from './react.ts';
 
 export const next: OxlintConfig = {
   extends: [react],
-  plugins: ['eslint', 'typescript', 'import', 'vitest', 'react', 'jsx-a11y', 'nextjs'],
+  plugins: [...REACT_PLUGINS, 'nextjs'],
   rules: {
     'nextjs/google-font-display': 'warn',
     'nextjs/google-font-preconnect': 'warn',

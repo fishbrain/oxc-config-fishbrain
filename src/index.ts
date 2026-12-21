@@ -19,6 +19,7 @@ export const lintConfig = (
   { ignorePatterns = [], disabledRules = [] }: LintOverrides = {},
 ): OxlintConfig => ({
   extends: [variants[variant]],
+  plugins: variants[variant].plugins,
   ignorePatterns: [...JS_FILES, ...ignorePatterns],
   rules: Object.fromEntries(disabledRules.map(rule => [rule, 'off'])),
 });

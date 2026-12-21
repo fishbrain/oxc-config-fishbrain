@@ -59,7 +59,6 @@ on. All arguments pass through.
 | `tailwindStylesheet` | `formatConfig` | Turns on Tailwind class sorting                 |
 | `astro`              | `formatConfig` | Turns on `.astro` formatting                    |
 
-
 ### Type-aware linting
 
 `fishbrain-lint` sets `OXLINT_TSGOLINT_PATH` to the `tsrs-lint` binary of this package. Oxlint

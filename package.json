@@ -1,9 +1,9 @@
 {
   "name": "@fishbrain/oxc-config",
   "version": "0.1.0",
-  "private": true,
   "description": "Oxlint and Oxfmt configs for Fishbrain TypeScript projects",
   "author": "Fishbrain",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fishbrain/oxc-config-fishbrain.git"
@@ -28,6 +28,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
     "typecheck": "tsc --noEmit",
     "lint": "node src/bin/lint.ts",
     "format": "node src/bin/format.ts",

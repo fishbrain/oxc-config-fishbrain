@@ -33,6 +33,8 @@ export const reactRules: Rules = {
   'react/display-name': 'error',
   'no-alert': 'error',
   'no-console': 'warn',
+  // The default depth of 2 misses text labels nested deeper, e.g. `<th><p><span>Label</span></p></th>`.
+  'jsx-a11y/control-has-associated-label': ['error', { depth: 6 }],
   'jsx-a11y/media-has-caption': 'off',
   'react/no-render-return-value': 'off',
 };

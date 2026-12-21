@@ -9,7 +9,7 @@ Prototype. Oxlint and Oxfmt configs for Fishbrain TypeScript projects. Replaces
 Install only this package:
 
 ```bash
-yarn add -D -E @fishbrain/oxc-config
+npm install -D -E @fishbrain/oxc-config
 ```
 
 Create `oxlint.config.ts`. Pick one variant: `base`, `react`, `next` or `astro`.
@@ -64,10 +64,10 @@ on. All arguments pass through.
 ## Development
 
 ```bash
-yarn typecheck
-yarn lint
-yarn format:check
-yarn build
+npm run typecheck
+npm run lint
+npm run format:check
+npm run build
 ```
 
 ## Type-aware linting

@@ -1,6 +1,6 @@
 {
   "name": "@fishbrain/oxc-config",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Oxlint and Oxfmt configs for Fishbrain TypeScript projects",
   "author": "Fishbrain",
   "license": "Apache-2.0",
@@ -36,6 +36,7 @@
   },
   "dependencies": {
     "@eslint-react/eslint-plugin": "5.30.8",
+    "eslint": "10.16.0",
     "eslint-plugin-testing-library": "7.16.3",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",

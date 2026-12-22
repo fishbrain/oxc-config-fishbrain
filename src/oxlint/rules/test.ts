@@ -11,6 +11,7 @@ export const vitestRules: Rules = {
   'vitest/no-mocks-import': 'error',
   'vitest/no-unneeded-async-expect-function': 'error',
   'vitest/prefer-called-exactly-once-with': 'error',
+  'vitest/warn-todo': 'warn',
   'typescript/unbound-method': 'off',
 };
 

@@ -6,7 +6,7 @@ export const reactRules: Rules = {
   'react/no-clone-element': 'warn',
   'eslint-react/no-context-provider': 'warn',
   'eslint-react/no-forward-ref': 'warn',
-  'react/no-unstable-nested-components': 'error',
+  'react/no-unstable-nested-components': ['error', { allowAsProps: true }],
   'react/no-did-mount-set-state': 'warn',
   'react/no-did-update-set-state': 'warn',
   'react/no-will-update-set-state': 'warn',

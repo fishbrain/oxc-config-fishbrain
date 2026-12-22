@@ -1,6 +1,6 @@
 {
   "name": "@fishbrain/oxc-config",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Oxlint and Oxfmt configs for Fishbrain TypeScript projects",
   "license": "Apache-2.0",
   "author": "Fishbrain",
